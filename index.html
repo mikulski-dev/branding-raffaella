@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raffaella's Branding guide</title>
+<meta name="author" content="Kacper Mikulski">
+<meta name="description" content="Made by Kacper for Raffaella. A step-by-step path through the Branding course, a helper to ask, quizzes, flashcards and a timed mock.">
+<meta property="og:title" content="Raffaella's Branding guide, by Kacper">
+<meta property="og:description" content="A step-by-step path through every chapter, a helper you can ask, quizzes and a timed mock. In bocca al lupo!">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mikulski-dev.github.io/branding-raffaella/preview.png">
+<meta property="og:url" content="https://mikulski-dev.github.io/branding-raffaella/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309090b'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f7d45a' font-family='Georgia' font-style='italic'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE a calm, premium study app made for one person, in the style of a personal dashboard
+   IDEA her own command centre for one exam: sidebar, today screen, a plan that runs itself
+   PICTURE the progress track glowing lemon to cherry, and the Keller pyramid in the same palette
+   COLOUR near-black #09090b, panels #141417, ink #f5f5f6, lemon #f7d45a, cherry #ff4d6d, sky, violet
+   TYPE Inter 800 tight for titles and figures, Dancing Script for her name
+   LAYOUT laptop: sidebar left, content right; phone: top bar with scrolling nav, one column */
+:root{color-scheme:dark;--bg:#09090b;--side:#0d0d0f;--panel:#141417;--panel2:#1c1c20;--line:#27272c;--ink:#f5f5f6;--mute:#9b9ba4;--dim:#63636c;--lemon:#f7d45a;--cherry:#ff4d6d;--orange:#ff9f43;--sky:#7cc4ff;--violet:#b493ff;--green:#3ddc84}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 Inter,system-ui,sans-serif;display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh;overflow-x:clip}
+a{color:var(--sky)}
+.side{position:sticky;top:0;height:100vh;background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:26px 14px 18px}
+.logo{font-family:'Dancing Script',cursive;font-size:38px;font-weight:600;padding:0 12px;line-height:1;color:var(--ink);text-decoration:none}
+.ticks{height:9px;margin:10px 14px 30px;width:110px;background:repeating-linear-gradient(90deg,var(--mute) 0 1.5px,transparent 1.5px 6px);-webkit-mask:linear-gradient(90deg,#000,#0008 60%,#0003);mask:linear-gradient(90deg,#000,#0008 60%,#0003)}
+.nav{display:flex;flex-direction:column;gap:3px}
+.nav a{display:flex;gap:13px;align-items:center;padding:10px 13px;border-radius:11px;color:var(--mute);text-decoration:none;font-weight:500;min-height:42px}
+.nav a:hover{color:var(--ink)}
+.nav a.on{background:var(--panel2);color:var(--ink)}
+.nav svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sfoot{margin-top:auto;display:flex;flex-direction:column;gap:12px;padding:0 8px}
+.by{color:var(--dim);font-size:13px;padding:0 6px}
+.lang{font:600 14px Inter,sans-serif;min-height:40px;border-radius:11px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;padding:8px 12px;display:flex;align-items:center;justify-content:space-between}
+.lang b{color:var(--lemon)}
+main{padding:clamp(24px,4vw,60px) clamp(16px,4.5vw,72px) 80px;width:100%;max-width:1240px}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:0 0 12px;text-wrap:balance}
+h1 .g{color:var(--dim)}
+h2{font-size:clamp(21px,2.4vw,26px);font-weight:800;letter-spacing:-.025em;line-height:1.15;margin:0 0 12px}
+h3{font-size:18px;font-weight:700;letter-spacing:-.01em;margin:28px 0 8px}
+p{margin:0 0 .85em}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+li{margin:.25em 0}
+.status{display:flex;gap:10px;align-items:baseline;color:var(--mute);font-size:17px;margin:0 0 30px;flex-wrap:wrap}
+.status b{color:var(--ink);font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--cherry);flex:none;align-self:center}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+.mt{margin-top:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.big{font-size:clamp(46px,7vw,78px);font-weight:800;letter-spacing:-.045em;line-height:1}
+.big small{font-size:18px;font-weight:500;color:var(--mute);letter-spacing:0;margin-left:8px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.hd .pct{color:var(--mute);font-size:15px}
+.hd .pct b{color:var(--ink)}
+.track{position:relative;height:4px;border-radius:4px;background:var(--panel2);margin:34px 0 12px}
+.track i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:linear-gradient(90deg,var(--lemon),var(--orange) 55%,var(--cherry))}
+.track b{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--lemon);transform:translate(-50%,-50%);box-shadow:0 0 0 5px #f7d45a2e,0 0 20px #f7d45a99}
+.tl{display:flex;justify-content:space-between;color:var(--dim);font-size:13px;gap:8px}
+.rows{display:flex;flex-direction:column}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.row:last-child{border-bottom:0}
+.row .l b{display:block;font-weight:600}
+.row .l span{color:var(--mute);font-size:13.5px}
+.row .v{font-weight:700;white-space:nowrap}
+.row .v::after{content:'›';color:var(--dim);margin-left:12px;font-weight:400}
+.c-l{color:var(--lemon)}.c-c{color:var(--cherry)}.c-s{color:var(--sky)}.c-v{color:var(--violet)}.c-g{color:var(--green)}.c-o{color:var(--orange)}
+.mute{color:var(--mute)}.small{font-size:13.5px}
+.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{border-color:var(--dim)}
+.btn.pri{background:var(--ink);color:#0b0b0d;border-color:var(--ink)}
+.btn.hot{background:linear-gradient(90deg,var(--lemon),var(--cherry));color:#1b0a0f;border:0}
+.btn:disabled{opacity:.35;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--lemon);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.chip{font:500 14px Inter,sans-serif;min-height:38px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--mute);cursor:pointer}
+.chip.on{background:var(--ink);color:#0b0b0d;border-color:var(--ink)}
+.pill{display:inline-flex;gap:7px;align-items:center;font-size:12.5px;font-weight:600;padding:3px 11px;border-radius:999px;background:var(--panel2);white-space:nowrap}
+.pill::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.pill.done{color:var(--green)}.pill.next{color:var(--lemon)}.pill.todo{color:var(--dim)}
+.stage{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:16px;background:var(--panel)}
+.stage .sh{display:flex;gap:10px;align-items:center;font-weight:700;font-size:17px;margin-bottom:6px}
+.stage .sh i{width:9px;height:9px;border-radius:50%;flex:none}
+.step{display:flex;justify-content:space-between;gap:14px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:10px;cursor:pointer;text-align:left;width:100%;color:inherit;font:inherit}
+.step:last-child{margin-bottom:0}
+.step b{display:block;font-weight:600}
+.step span.d{color:var(--mute);font-size:13.5px}
+.step.isnext{border-color:#f7d45a88;box-shadow:0 0 0 3px #f7d45a14}
+.step.ok b{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--dim)}
+.doc{max-width:780px}
+.doc .lead{font-size:18px;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin:10px 0 20px}
+th,td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--mute);background:var(--panel2)}
+.box{border-radius:14px;padding:14px 16px;margin:16px 0;border:1px solid}
+.box b:first-child{display:block;margin-bottom:3px}
+.key{background:#7cc4ff10;border-color:#7cc4ff40}.key b:first-child{color:var(--sky)}
+.trap{background:#f7d45a10;border-color:#f7d45a45}.trap b:first-child{color:var(--lemon)}
+.eg{border-style:dashed;border-color:var(--line)}.eg b:first-child{color:var(--violet)}
+details{border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin:10px 0;background:var(--panel)}
+summary{cursor:pointer;font-weight:600;min-height:26px}
+details[open] summary{margin-bottom:8px;color:var(--lemon)}
+.qtext{font-size:clamp(20px,2.6vw,26px);font-weight:700;letter-spacing:-.02em;line-height:1.3;margin:12px 0 18px}
+.opt{display:block;width:100%;text-align:left;border-radius:14px;border:1px solid var(--line);margin:9px 0;padding:13px 16px;font:500 15.5px Inter,sans-serif;background:var(--panel);color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--dim)}
+.opt.right{border-color:var(--green);background:#3ddc8414}
+.opt.wrong{border-color:var(--cherry);background:#ff4d6d14}
+.why{border-radius:14px;padding:14px 16px;margin-top:12px;background:var(--panel2)}
+.bar{height:4px;background:var(--panel2);border-radius:4px;overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--lemon),var(--cherry))}
+.flash{max-width:640px;margin:0 auto;min-height:280px;border-radius:24px;background:radial-gradient(120% 120% at 0% 0%,#2a2410,#141417 60%);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;cursor:pointer;user-select:none}
+.flash.back{background:radial-gradient(120% 120% at 100% 100%,#2b1018,#141417 60%)}
+.flash .t{font-size:clamp(24px,3.6vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.flash .d{font-size:19px;max-width:46ch}
+.cen{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.timer{position:sticky;top:12px;z-index:4;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.timer b{font-size:28px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;color:var(--lemon)}
+.mq{border-bottom:1px solid var(--line);padding:16px 8px;border-radius:10px}
+.mq label{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;cursor:pointer;border-radius:8px}
+.mq input{width:19px;height:19px;margin-top:3px;flex:none;accent-color:var(--lemon)}
+.mq.good{background:#3ddc840f}.mq.badq{background:#ff4d6d0f}
+textarea,input[type=text],input[type=date]{width:100%;font:16px/1.5 Inter,sans-serif;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--ink)}
+textarea{min-height:120px;margin:6px 0 4px;resize:vertical}
+input[type=date]{width:auto;color-scheme:dark}
+.casebox{background:var(--panel2);border-radius:16px;padding:18px 20px;margin:12px 0;border:1px solid var(--line)}
+.fig{position:relative;min-height:390px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{pointer-events:none;font-family:Inter,sans-serif;font-weight:700}
+.tier{cursor:pointer}
+.pyr{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.pq{color:var(--lemon);font-weight:700;font-size:15px;margin-bottom:4px}
+.chat{display:flex;flex-direction:column;height:calc(100vh - 250px);min-height:480px}
+.msgs{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding:4px 2px 12px}
+.msg{max-width:min(700px,94%);padding:14px 17px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.msg.me{align-self:flex-end;background:var(--ink);color:#0b0b0d;border-color:var(--ink);border-bottom-right-radius:6px}
+.msg.bot{border-bottom-left-radius:6px}
+.msg .src{font-size:12.5px;color:var(--dim);margin-bottom:6px;font-weight:600}
+.msg .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.msg .acts .btn{min-height:36px;padding:6px 12px;font-size:13.5px}
+.msg table{font-size:13.5px}
+.ask{display:flex;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.sugg{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}
+.sugg .chip{flex:none}
+.scroll{overflow-x:auto}
+@media(max-width:860px){body{display:block}.side{position:sticky;top:0;z-index:10;height:auto;flex-direction:row;align-items:center;padding:10px 12px;gap:8px;border-right:0;border-bottom:1px solid var(--line)}.logo{font-size:27px;padding:0 4px;flex:none}.ticks,.by{display:none}.nav{flex-direction:row;overflow-x:auto;gap:2px;flex:1;scrollbar-width:none}.nav a{flex:none;padding:8px 11px;min-height:40px}.sfoot{margin:0;padding:0;flex:none}.lang{min-height:38px;padding:6px 10px}.lang span{display:none}.grid2,.stage,.pyr{grid-template-columns:minmax(0,1fr)}.chat{height:calc(100vh - 200px)}}
+@media(max-width:600px){.nav a span{display:none}.nav a.on span{display:inline}table{font-size:13px}th,td{padding:7px 5px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--dim)}.card,.stage{padding:18px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<aside class="side">
+ <a class="logo" href="#today">Raffaella</a>
+ <div class="ticks" aria-hidden="true"></div>
+ <nav class="nav" id="nav"></nav>
+ <div class="sfoot">
+  <button class="lang" id="lang"><span id="langl"></span><b id="langv"></b></button>
+  <div class="by" id="by"></div>
+ </div>
+</aside>
+<main id="view"><p class="mute">Loading your guide...</p></main>
+
+<script src="en.js"></script>
+<script src="it.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const st={get(k,d){try{const v=JSON.parse(localStorage.getItem('brd-'+k));return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem('brd-'+k,JSON.stringify(v))}catch(e){}}};
+const LANG=st.get('lang2',null)||(()=>{try{return localStorage.getItem('brd-lang')||'en'}catch(e){return 'en'}})();
+const IT=LANG==='it';
+const D=IT?window.IT:window.EN;
+document.documentElement.lang=IT?'it':'en';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const UEN={nav:{today:'Today',path:'Your path',learn:'Learn',helper:'Helper',cards:'Flashcards',quiz:'Quiz',cases:'Cases',mock:'Mock exam',sheet:'Cheat sheet'},
+langl:'Language',by:'Made for you by Kacper',
+status0:'Set your exam date below.',statusN:n=>n===0?'The exam is today. You know this.':n===1?'The exam is tomorrow.':`${n} days to the exam.`,statusPast:'Exam date has passed. Set the next one below.',askAny:'Ask the helper anything.',
+stepsLeft:'steps left',done:'done',start:'Start',finish:'Exam ready',
+nextT:'Next step',nextGo:'Go',allDone:'Every step is done. Sit the mock once more, then rest.',
+examT:'Exam date',examD:'Set it once and the countdown appears at the top.',
+rChap:'Chapters learned',rChapD:'Ticked at the end of each chapter',rCards:'Flashcards known',rCardsD:'Cards you marked "knew it"',rQuiz:'Best full quiz',rQuizD:'All 52 questions, mixed',rMock:'Mock exam',rMockD:'Part I score out of 5',notyet:'Not yet',
+pyrT:'The model behind everything',pyrD:'Keller\'s pyramid. Tap each block until you can say all six from memory.',
+obj:'Objective',sub:'Sub-dimensions',side:'Left side: the rational route (performance, judgments). Right side: the emotional route (imagery, feelings). It is built from the bottom up.',
+pathT:'Your path',pathG:(a,b)=>`${a} of ${b} steps`,pathS:'Do the steps in order. Each one ticks itself when you finish it: a chapter when you mark it learned, a quiz when you score 70% or more.',
+st1:'Foundations',st1d:'What a brand is, what it is worth, and how it is built. Chapters 1 to 3.',st2:'Identity and elements',st2d:'Who the brand is, where it sits in the mind, and what it is made of. Chapters 4 to 6.',st3:'Growth and change',st3d:'Extensions, licences, co-branding, the long term, going global, AI. Chapters 7 to 10.',st4:'Practice like the exam',st4d:'Flashcards to lock it in, then the two class cases.',st5:'Exam rehearsal',st5d:'The timed mock, your mistakes, and one last read.',
+read:'Learn',readd:'Read it, then answer the check questions out loud',quizN:n=>`Quiz chapter ${n}`,quizd:'Score 70% or more to tick it',
+fcT:'Know 80% of the flashcards',fcD:'Tap through all chapters until most are "knew it"',cmT:'Read how to answer a case',cmD:'The five steps that win the case marks',c1T:'Write OLIVARA, then compare',c1D:'All four answers written in the boxes',c2T:'Write BRUMA, then compare',c2D:'All four answers written in the boxes',mkT:'Sit the timed mock',mkD:'One hour, no notes, then mark Part I',miT:'Clear your mistakes',miD:'Redo wrong questions until none are left',shT:'Read the cheat sheet',shD:'The last thing before the exam',
+ok:'Done',nx:'Next',todo:'To do',
+learnG:'10 chapters',check:'Check yourself',aloud:'Answer out loud first, then open.',learned:'Learned ✓',canex:'I can explain this chapter',quizch:'Quiz this chapter',nextch:'Next chapter',askch:'Ask the helper about it',
+cardsG:n=>`${n} cards`,cardsS:'Tap the card to turn it. Be honest: "Not yet" sends it back into the pile.',all:'All',ch:'Ch ',left:'left in this pile',known:'known overall',piledone:'Pile done.',pileagain:'Pick another chapter or tap to go again.',tap:'Tap to turn',knew:'Knew it',
+quizG:n=>`${n} questions`,quizS:'Exam-style questions with the reason behind every answer.',mist:'My mistakes',nomist:'No mistakes saved. Brava.',noq:'No questions here.',fin:'Finished',p80:'Bravissima. Move on, and come back to your mistakes tomorrow.',p50:'Getting there. Reread the traps in the chapter, then redo your mistakes.',p0:'Normal on a first pass. Read the chapter again, then retry. Forza!',again:'Again',qof:'Question',of:'of',chap:'Chapter',score:'Score',good:['Brava!','Esatto.','Perfetto.','Yes!'],bad:'Quasi.',nextq:'Next question',seesc:'See score',
+casesG:'4 with model answers',casesS:'Half the exam is two cases. Each question is worth about 0.6 points, so 4 to 6 focused lines beat a page. Every answer follows the same five steps.',
+m5:[['1. Name the model','Open with the framework from class.','"Using Keller\'s pyramid..."'],['2. Use the facts','Quote numbers and details from the case.','"priced 40% above the category"'],['3. Take a position','Yes, no, or yes with conditions. Never just pros and cons.','"Yes, but as an endorsed brand."'],['4. Justify, name a risk','A course argument, one risk, and how to manage it.','"Dilution, managed by quality clauses."'],['5. Recommend','A clear call, 2 or 3 conditions, a KPI if asked.','"KPI: % of target who describe the brand correctly."']],
+mh:['Step','What to write','Example'],lost:'<b>Where marks are lost</b>Generic answers that fit any brand. Not giving the exact number asked for. Listing pros and cons without deciding. Forgetting to name the model.',
+casehint:'Write your answer first. Then open the model answer and compare: did you name the model, use the numbers, and decide?',model:'Model answer',yours:'Your answer',
+mockG:'60 minutes',mockS:'A new paper in the same format as the real one: 20 questions, then two cases, one hour, no notes. These are not the class mock questions, so they test understanding, not memory.',
+before:'<b>Before you start</b><ul><li>Notes away. Phone face down.</li><li>Part I: about 15 minutes. Part II: about 20 minutes per case.</li><li>The clock keeps running if you close the page.</li></ul>',startT:'Start the clock: 60 minutes',tleft:'Time left',tup:'Time is up',reset:'Reset mock',p1:'Part I: 20 questions (5 points)',correct:'of 20 correct. Green is right, red is wrong; the reason is under each.',mark:'Mark Part I',p2:'Part II: two cases (5 points)',p2i:'Answer each in 4 to 6 lines with the five-step method. Then open the model answers and mark yourself: about 0.6 points per question if you named the model, used the case facts, decided and justified.',
+sheetG:'every model',traps:'The traps the exam sets',
+helperG:'ask anything',helperS:'Ask about any part of the course. It answers from your course notes, can summarise a chapter, quiz you, or tell you what to do next. For anything beyond the notes, tap "Ask Claude".',
+hello:'Ciao Raffaella. Ask me anything about the course: a model, a difference, a chapter summary, or what to study next. You can also say "quiz me on chapter 7".',
+ph:'Ask a question...',send:'Send',from:'From your notes',open:'Open the chapter',askClaude:'Ask Claude',clear:'Clear chat',
+sug:['What should I do next?','Summarise chapter 3','Equity vs value?','Explain Kapferer\'s prism','Line vs category extension','Quiz me on chapter 7','How do I answer case 1?','Who is liable for AI?'],
+covers:'Covers',remember:'The points to remember',notfound:'I could not find that in your notes. Try other words, or ask Claude, who gets your question with the course context.',
+nextIs:'Your next step:',quizIntro:'Here is one from',also:'Also relevant',
+claudeCtx:'I am studying for my Branding exam at university (Keller\'s brand equity and resonance pyramid, Aaker, Kapferer\'s prism, positioning, brand elements, architecture, extensions, licensing, co-branding, revitalisation, global brands, AI in branding). The exam is 20 multiple-choice questions and 2 business cases. My question: ',claudeEnd:' Explain it simply, give an example, and tell me how it could come up in the exam.'};
+const UIT={nav:{today:'Oggi',path:'Il tuo percorso',learn:'Studia',helper:'Assistente',cards:'Flashcard',quiz:'Quiz',cases:'Casi',mock:'Simulazione',sheet:'Riassunto'},
+langl:'Lingua',by:'Fatto per te da Kacper',
+status0:'Imposta qui sotto la data dell\'esame.',statusN:n=>n===0?'L\'esame è oggi. Lo sai.':n===1?'L\'esame è domani.':`${n} giorni all'esame.`,statusPast:'La data è passata. Imposta la prossima qui sotto.',askAny:'Chiedi qualsiasi cosa all\'assistente.',
+stepsLeft:'passi rimasti',done:'fatto',start:'Inizio',finish:'Pronta',
+nextT:'Prossimo passo',nextGo:'Vai',allDone:'Hai fatto ogni passo. Rifai la simulazione una volta, poi riposa.',
+examT:'Data dell\'esame',examD:'Impostala una volta e il conto alla rovescia appare in alto.',
+rChap:'Capitoli imparati',rChapD:'Si spuntano alla fine di ogni capitolo',rCards:'Flashcard sapute',rCardsD:'Carte segnate "la so"',rQuiz:'Miglior quiz completo',rQuizD:'Tutte le 52 domande, mescolate',rMock:'Simulazione',rMockD:'Punteggio della Parte I su 5',notyet:'Non ancora',
+pyrT:'Il modello dietro tutto',pyrD:'La piramide di Keller. Tocca ogni blocco finché non sai dire tutti e sei a memoria.',
+obj:'Obiettivo',sub:'Sotto-dimensioni',side:'A sinistra la via razionale (performance, judgments). A destra quella emotiva (imagery, feelings). Si costruisce dal basso.',
+pathT:'Il tuo percorso',pathG:(a,b)=>`${a} di ${b} passi`,pathS:'Fai i passi in ordine. Ognuno si spunta da solo quando lo finisci: un capitolo quando lo segni come imparato, un quiz quando fai almeno il 70%.',
+st1:'Le basi',st1d:'Cos\'è un brand, quanto vale e come si costruisce. Capitoli 1-3.',st2:'Identità ed elementi',st2d:'Chi è il brand, dove sta nella mente e di cosa è fatto. Capitoli 4-6.',st3:'Crescita e cambiamento',st3d:'Estensioni, licenze, co-branding, lungo periodo, globale, IA. Capitoli 7-10.',st4:'Esercitati come all\'esame',st4d:'Flashcard per fissare tutto, poi i due casi di classe.',st5:'Prova generale',st5d:'La simulazione a tempo, i tuoi errori e un\'ultima lettura.',
+read:'Studia',readd:'Leggilo, poi rispondi ad alta voce alle domande di verifica',quizN:n=>`Quiz capitolo ${n}`,quizd:'Fai almeno il 70% per spuntarlo',
+fcT:'Sapere l\'80% delle flashcard',fcD:'Ripassa tutti i capitoli finché quasi tutte sono "la so"',cmT:'Leggi come rispondere a un caso',cmD:'I cinque passi che fanno prendere i punti',c1T:'Scrivi OLIVARA, poi confronta',c1D:'Tutte e quattro le risposte scritte',c2T:'Scrivi BRUMA, poi confronta',c2D:'Tutte e quattro le risposte scritte',mkT:'Fai la simulazione a tempo',mkD:'Un\'ora, senza appunti, poi correggi la Parte I',miT:'Elimina i tuoi errori',miD:'Rifai le domande sbagliate finché non ne resta nessuna',shT:'Leggi il riassunto',shD:'L\'ultima cosa prima dell\'esame',
+ok:'Fatto',nx:'Prossimo',todo:'Da fare',
+learnG:'10 capitoli',check:'Verifica',aloud:'Rispondi prima ad alta voce, poi apri.',learned:'Imparato ✓',canex:'So spiegare questo capitolo',quizch:'Quiz su questo capitolo',nextch:'Capitolo successivo',askch:'Chiedi all\'assistente',
+cardsG:n=>`${n} carte`,cardsS:'Tocca la carta per girarla. Sii onesta: "Non ancora" la rimette nel mazzo.',all:'Tutti',ch:'Cap ',left:'rimaste nel mazzo',known:'sapute in totale',piledone:'Mazzo finito.',pileagain:'Scegli un altro capitolo o tocca per ricominciare.',tap:'Tocca per girare',knew:'La so',
+quizG:n=>`${n} domande`,quizS:'Domande in stile esame, con il perché di ogni risposta.',mist:'I miei errori',nomist:'Nessun errore salvato. Brava.',noq:'Nessuna domanda qui.',fin:'Finito',p80:'Bravissima. Vai avanti e domani ripassa i tuoi errori.',p50:'Ci sei quasi. Rileggi le trappole del capitolo, poi rifai i tuoi errori.',p0:'Normale al primo giro. Rileggi il capitolo e riprova. Forza!',again:'Di nuovo',qof:'Domanda',of:'di',chap:'Capitolo',score:'Punti',good:['Brava!','Esatto.','Perfetto.','Sì!'],bad:'Quasi.',nextq:'Domanda successiva',seesc:'Vedi il punteggio',
+casesG:'4 con risposte modello',casesS:'Metà dell\'esame sono due casi. Ogni domanda vale circa 0,6 punti, quindi 4-6 righe mirate valgono più di una pagina. Ogni risposta segue gli stessi cinque passi.',
+m5:[['1. Nomina il modello','Apri con il modello visto in classe.','"Usando la piramide di Keller..."'],['2. Usa i dati','Cita numeri e dettagli del caso.','"prezzo 40% sopra la categoria"'],['3. Prendi posizione','Sì, no, o sì a condizioni. Mai solo pro e contro.','"Sì, ma come endorsed brand."'],['4. Giustifica e nomina un rischio','Un argomento del corso, un rischio e come gestirlo.','"Diluizione, gestita con clausole di qualità."'],['5. Raccomanda','Una decisione chiara, 2-3 condizioni, un KPI se richiesto.','"KPI: % del target che descrive il brand correttamente."']],
+mh:['Passo','Cosa scrivere','Esempio'],lost:'<b>Dove si perdono punti</b>Risposte generiche che vanno bene per qualsiasi marchio. Non dare il numero esatto richiesto. Elencare pro e contro senza decidere. Dimenticare di nominare il modello.',
+casehint:'Scrivi prima la tua risposta. Poi apri la risposta modello e confronta: hai nominato il modello, usato i numeri e deciso?',model:'Risposta modello',yours:'La tua risposta',
+mockG:'60 minuti',mockS:'Un compito nuovo con lo stesso formato di quello vero: 20 domande, poi due casi, un\'ora, senza appunti. Non sono le domande della simulazione di classe, quindi verifica se hai capito, non se ricordi.',
+before:'<b>Prima di iniziare</b><ul><li>Appunti via. Telefono a faccia in giù.</li><li>Parte I: circa 15 minuti. Parte II: circa 20 minuti per caso.</li><li>Il tempo scorre anche se chiudi la pagina.</li></ul>',startT:'Avvia il timer: 60 minuti',tleft:'Tempo rimasto',tup:'Tempo scaduto',reset:'Ricomincia',p1:'Parte I: 20 domande (5 punti)',correct:'su 20 corrette. Verde è giusto, rosso è sbagliato; la spiegazione è sotto ogni domanda.',mark:'Correggi la Parte I',p2:'Parte II: due casi (5 punti)',p2i:'Rispondi a ciascuna in 4-6 righe con il metodo dei cinque passi. Poi apri le risposte modello e valutati: circa 0,6 punti a domanda se hai nominato il modello, usato i dati, deciso e giustificato.',
+sheetG:'tutti i modelli',traps:'Le trappole dell\'esame',
+helperG:'chiedi qualsiasi cosa',helperS:'Chiedi di qualsiasi parte del corso. Risponde dai tuoi appunti, può riassumere un capitolo, farti un quiz o dirti cosa fare dopo. Per tutto il resto, tocca "Chiedi a Claude".',
+hello:'Ciao Raffaella. Chiedimi qualsiasi cosa sul corso: un modello, una differenza, il riassunto di un capitolo o cosa studiare dopo. Puoi anche dire "fammi un quiz sul capitolo 7".',
+ph:'Fai una domanda...',send:'Invia',from:'Dai tuoi appunti',open:'Apri il capitolo',askClaude:'Chiedi a Claude',clear:'Cancella chat',
+sug:['Cosa devo fare adesso?','Riassumi il capitolo 3','Differenza tra equity e value?','Spiegami il prisma di Kapferer','Line o category extension','Fammi un quiz sul capitolo 7','Come rispondo al caso 1?','Chi è responsabile dell\'IA?'],
+covers:'Tratta',remember:'I punti da ricordare',notfound:'Non l\'ho trovato nei tuoi appunti. Prova con altre parole, oppure chiedi a Claude, che riceve la tua domanda con il contesto del corso.',
+nextIs:'Il tuo prossimo passo:',quizIntro:'Eccone una dal',also:'Vedi anche',
+claudeCtx:'Sto studiando per l\'esame di Branding all\'università (brand equity di Keller e la resonance pyramid, Aaker, il prisma di Kapferer, posizionamento, brand elements, architettura, estensioni, licensing, co-branding, revitalization, brand globali, IA nel branding). L\'esame ha 20 domande a scelta multipla e 2 casi aziendali. La mia domanda: ',claudeEnd:' Spiegamelo in modo semplice, in italiano, con un esempio, e dimmi come potrebbe uscire all\'esame.'};
+const U=IT?UIT:UEN;
+
+/* ---------- icons + nav ---------- */
+const ICO={today:'<path d="M3 17h18M6 13a6 6 0 0 1 12 0M12 4v2M4.9 7.9l1.4 1.4M19.1 7.9l-1.4 1.4"/>',path:'<circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8.2 6H14a3.5 3.5 0 0 1 0 7h-4a3.5 3.5 0 0 0 0 7h5.8"/>',learn:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>',helper:'<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z"/><path d="M9 9.5h6M9 12h4"/>',cards:'<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/>',quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/>',cases:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/>',mock:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/>',sheet:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/>'};
+const VIEWS=['today','path','learn','helper','cards','quiz','cases','mock','sheet'];
+$('#nav').innerHTML=VIEWS.map(v=>`<a href="#${v}" data-v="${v}"><svg viewBox="0 0 24 24">${ICO[v]}</svg><span>${U.nav[v]}</span></a>`).join('');
+$('#langl').textContent=U.langl;$('#langv').textContent=IT?'IT · EN':'EN · IT';$('#by').textContent=U.by;
+$('#lang').onclick=()=>{st.set('lang2',IT?'en':'it');location.reload()};
+
+/* ---------- progress / path ---------- */
+const filled=k=>[0,1,2,3].every(j=>(st.get(k+'-'+j,'')||'').trim().length>=40);
+let qCh=0;
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+const steps=()=>{const done=st.get('done',[]),qb=st.get('qbest',{}),known=st.get('known',[]),seen=st.get('seen',[]),ms=st.get('mScore',null),w=st.get('wrong',[]);
+ const chs=r=>r.flatMap(i=>[{t:U.read+': '+D.CH[i].t.replace(/^\d+\.\s*/,''),d:U.readd,go:()=>go('learn-'+(i+1)),ok:done.includes(i)},{t:U.quizN(i+1),d:U.quizd,go:()=>{qCh=i+1;go('quiz')},ok:(qb[String(i+1)]||0)>=70}]);
+ return [{t:U.st1,d:U.st1d,c:'var(--lemon)',s:chs([0,1,2])},{t:U.st2,d:U.st2d,c:'var(--sky)',s:chs([3,4,5])},{t:U.st3,d:U.st3d,c:'var(--violet)',s:chs([6,7,8,9])},
+ {t:U.st4,d:U.st4d,c:'var(--orange)',s:[{t:U.fcT,d:U.fcD,go:()=>go('cards'),ok:known.length>=Math.ceil(D.F.length*.8)},{t:U.cmT,d:U.cmD,go:()=>go('cases'),ok:seen.includes('cases')},{t:U.c1T,d:U.c1D,go:()=>go('cases'),ok:filled('cls0')},{t:U.c2T,d:U.c2D,go:()=>go('cases'),ok:filled('cls1')}]},
+ {t:U.st5,d:U.st5d,c:'var(--cherry)',s:[{t:U.mkT,d:U.mkD,go:()=>go('mock'),ok:ms!=null},{t:U.miT,d:U.miD,go:()=>{qCh=-1;go('quiz')},ok:ms!=null&&w.length===0},{t:U.shT,d:U.shD,go:()=>go('sheet'),ok:seen.includes('sheet')}]}]};
+const flat=()=>steps().flatMap(g=>g.s);
+const nextStep=()=>flat().find(s=>!s.ok);
+
+/* ---------- pyramid ---------- */
+let pSel='sal';
+const PF={res:['#ff4d6d','#fff'],jud:['#ff9f43','#1b0d02'],fee:['#ff86a8','#22060f'],per:['#7cc4ff','#04182a'],ima:['#b493ff','#150a2c'],sal:['#f7d45a','#2a2003']};
+const pInfo=()=>{const t=D.P[pSel];const e=$('#pyrinfo');if(!e)return;e.innerHTML=`<div class="pq">${t.q}</div><h2 style="margin-bottom:4px">${t.n}</h2><p class="mute small">${t.s}. ${U.obj}: ${t.o}.</p><p>${t.d}</p><b>${U.sub}</b><ul>${t.sub.map(x=>`<li>${x}</li>`).join('')}</ul><p class="small mute" style="margin:0">${U.side}</p>`};
+let pRo=null;
+const pDraw=()=>{const ps=$('#pyrsvg');if(!ps)return;const W=ps.clientWidth,H=ps.clientHeight;if(!W||!H)return;const t=8,b=H-8,cx=W/2,mw=Math.min(W*.49,H*.78);
+ const hw=y=>mw*(.1+.9*(y-t)/(b-t));const ys=[t,t+(b-t)*.24,t+(b-t)*.5,t+(b-t)*.75,b];const g=5;const fs=W<420?12.5:15;
+ const tr=(k,y0,y1,side)=>{const a=hw(y0+g/2),c=hw(y1-g/2);let p;
+  if(side===0)p=[[cx-a,y0+g/2],[cx+a,y0+g/2],[cx+c,y1-g/2],[cx-c,y1-g/2]];
+  else if(side<0)p=[[cx-a,y0+g/2],[cx-g/2,y0+g/2],[cx-g/2,y1-g/2],[cx-c,y1-g/2]];
+  else p=[[cx+g/2,y0+g/2],[cx+a,y0+g/2],[cx+c,y1-g/2],[cx+g/2,y1-g/2]];
+  const tx=side===0?cx:cx+side*(a+c)/4,ty=(y0+y1)/2+fs*.35,sel=k===pSel;
+  return `<g class="tier" data-k="${k}" tabindex="0" role="button" aria-label="${D.P[k].n}"><polygon points="${p.map(q=>q.join(',')).join(' ')}" fill="${PF[k][0]}" opacity="${sel?1:.82}" stroke="${sel?'#fff':'none'}" stroke-width="${sel?2.5:0}" stroke-linejoin="round"/><text x="${tx}" y="${ty}" text-anchor="middle" fill="${PF[k][1]}" font-size="${fs}">${D.P[k].n}</text></g>`};
+ ps.innerHTML=tr('res',ys[0],ys[1],0)+tr('jud',ys[1],ys[2],-1)+tr('fee',ys[1],ys[2],1)+tr('per',ys[2],ys[3],-1)+tr('ima',ys[2],ys[3],1)+tr('sal',ys[3],ys[4],0);
+ ps.querySelectorAll('.tier').forEach(el=>{const f=()=>{pSel=el.dataset.k;pInfo();pDraw()};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}})};
+const pyrHtml=()=>`<div class="card mt"><h2>${U.pyrT}</h2><p class="mute">${U.pyrD}</p><div class="pyr"><div class="fig"><svg id="pyrsvg"></svg></div><div id="pyrinfo"></div></div></div>`;
+const pyrMount=()=>{pInfo();if(pRo)pRo.disconnect();const s=$('#pyrsvg');if(s){pRo=new ResizeObserver(pDraw);pRo.observe(s)}};
+
+/* ---------- TODAY ---------- */
+const todayV=()=>{const now=new Date();const loc=IT?'it-IT':'en-GB';
+ const wd=now.toLocaleDateString(loc,{weekday:'long'}),dm=now.toLocaleDateString(loc,{day:'numeric',month:'long'});
+ const ex=st.get('exam','');let stx=U.status0;
+ if(ex){const [y,m,d]=ex.split('-').map(Number);const e=new Date(y,m-1,d),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());const n=Math.round((e-t0)/864e5);stx=n<0?U.statusPast:U.statusN(n)}
+ const f=flat(),dn=f.filter(s=>s.ok).length,pct=Math.round(dn/f.length*100),nx=nextStep();
+ const done=st.get('done',[]).length,k=st.get('known',[]).length,best=st.get('qbest',{})['0'],ms=st.get('mScore',null);
+ $('#view').innerHTML=`<h1>${wd[0].toUpperCase()+wd.slice(1)} <span class="g">· ${dm}</span></h1>
+ <div class="status"><span class="dot"></span><span>${stx}</span><b>${U.askAny}</b></div>
+ <div class="card"><div class="hd"><div class="big">${f.length-dn}<small>${U.stepsLeft}</small></div><div class="pct"><b>${pct}%</b> ${U.done}</div></div>
+ <div class="track"><i style="width:${pct}%"></i><b style="left:${Math.max(1,pct)}%"></b></div>
+ <div class="tl"><span>${U.start}</span><span>${U.ch}3</span><span>${U.ch}6</span><span>${U.ch}10</span><span>${U.nav.mock}</span><span>${U.finish}</span></div></div>
+ <div class="grid2 mt">
+  <div class="card rows">
+   <a class="row" href="#learn"><div class="l"><b>${U.rChap}</b><span>${U.rChapD}</span></div><div class="v c-l">${done} / 10</div></a>
+   <a class="row" href="#cards"><div class="l"><b>${U.rCards}</b><span>${U.rCardsD}</span></div><div class="v c-s">${k} / ${D.F.length}</div></a>
+   <a class="row" href="#quiz"><div class="l"><b>${U.rQuiz}</b><span>${U.rQuizD}</span></div><div class="v c-v">${best!=null?best+'%':U.notyet}</div></a>
+   <a class="row" href="#mock"><div class="l"><b>${U.rMock}</b><span>${U.rMockD}</span></div><div class="v c-c">${ms!=null?(ms*.25).toFixed(2)+' / 5':U.notyet}</div></a>
+  </div>
+  <div class="card" style="display:flex;flex-direction:column">
+   <div class="mute small" style="font-weight:600">${U.nextT}</div>
+   <h2 style="margin:6px 0 4px">${nx?nx.t:U.allDone}</h2><p class="mute">${nx?nx.d:''}</p>
+   ${nx?`<div><button class="btn hot" id="gonext">${U.nextGo} →</button></div>`:''}
+   <div style="margin-top:auto;padding-top:22px;border-top:1px solid var(--line)"><div class="mute small" style="font-weight:600;margin-bottom:8px">${U.examT}</div><input type="date" id="exam" value="${esc(ex)}" aria-label="${U.examT}"><p class="small mute" style="margin:8px 0 0">${U.examD}</p></div>
+  </div>
+ </div>${pyrHtml()}`;
+ if(nx)$('#gonext').onclick=nx.go;
+ $('#exam').onchange=e=>{st.set('exam',e.target.value);todayV()};
+ pyrMount()};
+
+/* ---------- PATH ---------- */
+const pathV=()=>{const S=steps(),f=S.flatMap(g=>g.s),dn=f.filter(s=>s.ok).length,nx=f.find(s=>!s.ok);
+ $('#view').innerHTML=`<h1>${U.pathT} <span class="g">· ${U.pathG(dn,f.length)}</span></h1><div class="status"><span class="dot" style="background:var(--lemon)"></span><span style="flex:1 1 0">${U.pathS}</span></div>
+ ${S.map((g,gi)=>`<section class="stage"><div><div class="sh"><i style="background:${g.c}"></i>${g.t}</div><p class="mute small">${g.d}</p></div><div>${g.s.map((s,si)=>`<button class="step ${s.ok?'ok':''} ${s===nx?'isnext':''}" data-g="${gi}" data-s="${si}"><span><b>${s.t}</b><span class="d">${s.d}</span></span><span class="pill ${s.ok?'done':s===nx?'next':'todo'}">${s.ok?U.ok:s===nx?U.nx:U.todo}</span></button>`).join('')}</div></section>`).join('')}`;
+ document.querySelectorAll('.step').forEach(b=>b.onclick=()=>S[+b.dataset.g].s[+b.dataset.s].go())};
+
+/* ---------- LEARN ---------- */
+let cur=st.get('ch',0);
+const learnV=n=>{if(n!=null)cur=n;st.set('ch',cur);const done=st.get('done',[]);const c=D.CH[cur];
+ $('#view').innerHTML=`<h1>${U.nav.learn} <span class="g">· ${U.learnG}</span></h1>
+ <div class="chips">${D.CH.map((x,i)=>`<button class="chip ${i===cur?'on':''}" data-i="${i}">${done.includes(i)?'✓ ':''}${i+1}</button>`).join('')}</div>
+ <div class="doc"><h2 style="font-size:clamp(26px,3.2vw,34px)">${c.t}</h2>${c.h}<h3>${U.check}</h3><p class="mute small">${U.aloud}</p>${c.c.map(q=>`<details><summary>${q[0]}</summary>${q[1]}</details>`).join('')}
+ <div class="btns"><button class="btn ${done.includes(cur)?'':'hot'}" id="chdone">${done.includes(cur)?U.learned:U.canex}</button><button class="btn" id="chq">${U.quizch}</button><button class="btn" id="cha">${U.askch}</button>${cur<9?`<button class="btn" id="chn">${U.nextch} →</button>`:''}</div></div>`;
+ document.querySelectorAll('.chips .chip').forEach(b=>b.onclick=()=>go('learn-'+(+b.dataset.i+1)));
+ $('#chdone').onclick=()=>{const d=st.get('done',[]);st.set('done',d.includes(cur)?d.filter(x=>x!==cur):[...d,cur]);learnV()};
+ $('#chq').onclick=()=>{qCh=cur+1;go('quiz')};
+ $('#cha').onclick=()=>{pending=(IT?'Riassumi il capitolo ':'Summarise chapter ')+(cur+1);go('helper')};
+ const nb=$('#chn');if(nb)nb.onclick=()=>go('learn-'+(cur+2))};
+
+/* ---------- QUIZ ---------- */
+const shuffle=a=>{const r=a.slice();for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r};
+let qPool=[],qI=0,qScore=0,qLock=false;
+const quizV=()=>{const w=st.get('wrong',[]);
+ $('#view').innerHTML=`<h1>${U.nav.quiz} <span class="g">· ${U.quizG(D.Q.length)}</span></h1><p class="mute">${U.quizS}</p>
+ <div class="chips">${[[U.all,0],...D.CH.map((c,i)=>[U.ch+(i+1),i+1]),[U.mist+' ('+w.length+')',-1]].map(o=>`<button class="chip ${o[1]===qCh?'on':''}" data-c="${o[1]}">${o[0]}</button>`).join('')}</div><div class="card" id="qbox" style="max-width:820px"></div>`;
+ document.querySelectorAll('.chips .chip').forEach(b=>b.onclick=()=>{qCh=+b.dataset.c;quizV()});
+ qPool=shuffle(D.Q.map((q,i)=>i).filter(i=>qCh===0||(qCh===-1?w.includes(i):D.Q[i][0]===qCh)));qI=0;qScore=0;qShow()};
+const qShow=()=>{const b=$('#qbox');if(!b)return;
+ if(!qPool.length){b.innerHTML=`<p class="qtext">${qCh===-1?U.nomist:U.noq}</p>`;return}
+ if(qI>=qPool.length){const pct=Math.round(qScore/qPool.length*100);const best=st.get('qbest',{});const k=String(qCh);if(qCh>=0&&!(best[k]>=pct)){best[k]=pct;st.set('qbest',best)}
+  b.innerHTML=`<p class="mute">${U.fin}</p><div class="big">${qScore}<small>/ ${qPool.length}</small></div><p style="margin-top:14px">${pct>=80?U.p80:pct>=50?U.p50:U.p0}</p><div class="btns"><button class="btn pri" id="qa">${U.again}</button><button class="btn" id="qm">${U.mist}</button></div>`;
+  $('#qa').onclick=quizV;$('#qm').onclick=()=>{qCh=-1;quizV()};return}
+ const id=qPool[qI],q=D.Q[id];qLock=false;
+ b.innerHTML=`<div class="mute small">${U.qof} ${qI+1} ${U.of} ${qPool.length} · ${U.chap} ${q[0]} · ${U.score} ${qScore}</div><div class="bar"><i style="width:${qI/qPool.length*100}%"></i></div><p class="qtext">${q[1]}</p>${q[2].map((o,i)=>`<button class="opt" data-i="${i}">${String.fromCharCode(97+i)}) ${o}</button>`).join('')}<div id="qwhy"></div>`;
+ b.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(qLock)return;qLock=true;const i=+o.dataset.i,ok=i===q[3];let w=st.get('wrong',[]);
+  if(ok){qScore++;w=w.filter(x=>x!==id)}else if(!w.includes(id))w.push(id);st.set('wrong',w);
+  b.querySelectorAll('.opt').forEach(x=>{const xi=+x.dataset.i;if(xi===q[3])x.classList.add('right');else if(xi===i)x.classList.add('wrong')});
+  $('#qwhy').innerHTML=`<div class="why"><b>${ok?U.good[qI%4]:U.bad}</b> ${q[4]}</div><div class="btns"><button class="btn pri" id="qn">${qI+1<qPool.length?U.nextq:U.seesc} →</button></div>`;
+  $('#qn').onclick=()=>{qI++;qShow()};$('#qn').focus()})};
+
+/* ---------- CARDS ---------- */
+let fCh=0,fPile=[],fBack=false;
+const cardsV=()=>{$('#view').innerHTML=`<h1>${U.nav.cards} <span class="g">· ${U.cardsG(D.F.length)}</span></h1><p class="mute">${U.cardsS}</p>
+ <div class="chips">${[0,1,2,3,4,5,6,7,8,9,10].map(c=>`<button class="chip ${c===fCh?'on':''}" data-c="${c}">${c?U.ch+c:U.all}</button>`).join('')}</div>
+ <div class="flash" id="flash" tabindex="0" role="button"></div><div class="cen"><button class="btn" id="fno">${U.notyet}</button><button class="btn pri" id="fyes">${U.knew}</button></div><p class="cen mute small" id="fcount"></p>`;
+ document.querySelectorAll('.chips .chip').forEach(b=>b.onclick=()=>{fCh=+b.dataset.c;cardsV()});
+ fPile=shuffle(D.F.map((f,i)=>i).filter(i=>!fCh||D.F[i][0]===fCh));fBack=false;
+ $('#flash').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('#flash').click()}};
+ $('#fyes').onclick=()=>{const id=fPile.shift();const k=st.get('known',[]);if(!k.includes(id)){k.push(id);st.set('known',k)}fBack=false;fShow()};
+ $('#fno').onclick=()=>{const id=fPile.shift();fPile.push(id);st.set('known',st.get('known',[]).filter(x=>x!==id));fBack=false;fShow()};fShow()};
+const fShow=()=>{const el=$('#flash');const known=st.get('known',[]);$('#fcount').textContent=`${fPile.length} ${U.left} · ${known.length} / ${D.F.length} ${U.known}`;
+ if(!fPile.length){el.className='flash';el.innerHTML=`<div class="t">${U.piledone}</div><div class="d mute">${U.pileagain}</div>`;el.onclick=cardsV;$('#fyes').disabled=$('#fno').disabled=true;return}
+ $('#fyes').disabled=$('#fno').disabled=false;const f=D.F[fPile[0]];el.className='flash'+(fBack?' back':'');
+ el.innerHTML=fBack?`<div class="d">${f[2]}</div>`:`<div class="small mute" style="margin-bottom:10px">${U.chap} ${f[0]}</div><div class="t">${f[1]}</div><div class="small mute" style="margin-top:16px">${U.tap}</div>`;
+ el.onclick=()=>{fBack=!fBack;fShow()}};
+
+/* ---------- CASES + MOCK ---------- */
+const caseHtml=(c,key)=>`<h2 style="margin-top:34px">${c.n}</h2><div class="casebox">${c.s}</div><p class="mute small">${U.casehint}</p>${c.qs.map((q,i)=>`<h3>${q[0]}</h3><textarea id="${key}-${i}" aria-label="${U.yours}">${esc(st.get(key+'-'+i,''))}</textarea><details><summary>${U.model}</summary>${q[1]}</details>`).join('')}`;
+const casesV=()=>{$('#view').innerHTML=`<h1>${U.nav.cases} <span class="g">· ${U.casesG}</span></h1><p>${U.casesS}</p><div class="doc"><table class="stack"><thead><tr>${U.mh.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${U.m5.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table><div class="box trap">${U.lost}</div>${D.CASES.map((c,i)=>caseHtml(c,'cls'+i)).join('')}</div>`};
+let mT=null;
+const fmt=s=>{s=Math.max(0,s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const mockV=()=>{clearInterval(mT);const mStart=st.get('mStart',0),mDone=st.get('mDone',false),mAns=st.get('mAns',{});
+ let h=`<h1>${U.nav.mock} <span class="g">· ${U.mockG}</span></h1><p class="doc">${U.mockS}</p><div class="doc">`;
+ if(!mStart){$('#view').innerHTML=h+`<div class="casebox">${U.before}<button class="btn hot" id="mgo">${U.startT}</button></div></div>`;$('#mgo').onclick=()=>{st.set('mStart',Date.now());mockV()};return}
+ let score=0;D.M.forEach((q,i)=>{if(mAns[i]===q[3])score++});
+ h+=`<div class="timer"><span class="mute">${U.tleft}</span><b id="mclock"></b><button class="btn" id="mreset">${U.reset}</button></div><h2>${U.p1}</h2>
+ ${mDone?`<div class="casebox"><div class="big">${(score*.25).toFixed(2)}<small>/ 5</small></div><p style="margin:10px 0 0">${score} ${U.correct}</p></div>`:''}
+ ${D.M.map((q,i)=>`<div class="mq ${mDone?(mAns[i]===q[3]?'good':'badq'):''}"><b>${i+1}. ${q[1]}</b>${q[2].map((o,j)=>`<label><input type="radio" name="m${i}" value="${j}" ${mAns[i]===j?'checked':''} ${mDone?'disabled':''}><span>${String.fromCharCode(97+j)}) ${o}${mDone&&j===q[3]?' ✓':''}</span></label>`).join('')}${mDone?`<p class="small mute" style="margin:4px 4px 0">${q[4]}</p>`:''}</div>`).join('')}
+ ${mDone?'':`<div class="btns"><button class="btn pri" id="msub">${U.mark}</button></div>`}
+ <h2 style="margin-top:40px">${U.p2}</h2><p class="mute">${U.p2i}</p>${D.MC.map((c,i)=>caseHtml(c,'mc'+i)).join('')}</div>`;
+ $('#view').innerHTML=h;
+ document.querySelectorAll('.mq input').forEach(r=>r.onchange=()=>{const a=st.get('mAns',{});a[r.name.slice(1)]=+r.value;st.set('mAns',a)});
+ const sb=$('#msub');if(sb)sb.onclick=()=>{const a=st.get('mAns',{});let sc=0;D.M.forEach((q,i)=>{if(a[i]===q[3])sc++});st.set('mDone',true);st.set('mScore',sc);mockV();window.scrollTo({top:0})};
+ $('#mreset').onclick=()=>{['mAns','mStart','mDone'].forEach(k=>st.set(k,k==='mAns'?{}:0));D.MC.forEach((c,i)=>c.qs.forEach((q,j)=>st.set('mc'+i+'-'+j,'')));mockV()};
+ const tick=()=>{const el=$('#mclock');if(!el){clearInterval(mT);return}const left=3600-Math.floor((Date.now()-mStart)/1000);el.textContent=left>0?fmt(left):U.tup};tick();mT=setInterval(tick,1000)};
+document.addEventListener('input',e=>{if(e.target.tagName==='TEXTAREA'&&e.target.id)st.set(e.target.id,e.target.value)});
+
+/* ---------- SHEET ---------- */
+const sheetV=()=>{$('#view').innerHTML=`<h1>${U.nav.sheet} <span class="g">· ${U.sheetG}</span></h1><div class="card scroll"><table class="stack" style="margin:0"><thead><tr><th>Model</th><th>${IT?'Cosa ricordare':'What to remember'}</th></tr></thead><tbody>${D.S.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('')}</tbody></table></div><h2 style="margin-top:32px">${U.traps}</h2><div class="grid2">${D.T.map(t=>`<div class="box trap" style="margin:0">${t}</div>`).join('')}</div>`};
+
+/* ---------- HELPER ---------- */
+const norm=t=>String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const STOP=new Set('the a an of to in on for and or is are was what whats how why which who does do did i me my you your it its be with about between explain tell give can could would should this that these those from as at by not no please mean means meaning il lo la i gli le un una uno di da con su per tra fra e o ed che cosa come perche quale quali chi mi ti si ci non del della dello dei degli delle al allo alla ai agli alle nel nello nella nei negli nelle sono spiegami spiega dimmi dammi significa vuol dire'.split(' '));
+const stem=w=>w.length>4&&w.endsWith('s')&&!w.endsWith('ss')?w.slice(0,-1):w;
+const toks=t=>norm(t).replace(/co-?brand/g,'cobrand').replace(/sub-?brand/g,'subbrand').split(/[^a-z0-9]+/).filter(w=>w&&w.length>1&&!STOP.has(w)).map(stem);
+const ALIAS=[['pyramid','piramide','cbbe','resonance','keller'],['prism','prisma','kapferer'],['equity','aaker'],['value','valore','interbrand','valuation','valutazione','worth'],['architecture','architettura','monolithic','monolitico','endorsed','subbrand','house'],['extension','estensione','estensioni','stretch','extend'],['licensing','licence','license','licenza','licensee','licensor','royalty'],['cobrand','cobranding'],['revitalization','revitalisation','rilancio','revitalize','revitalise','revitalizzazione'],['rebranding','rebrand'],['global','globale','glocal','glocalization','glocalisation','glocalizzazione','standardization','standardisation','standardizzazione','adaptation','adattamento','abroad','estero'],['bias','biase','anchoring','ancoraggio','decoy','reciprocity','scarcity'],['ai','ia','intelligenza','artificial','artificiale','chatbot','gdpr','liable','responsabile','liability','responsabilita'],['omnichannel','omnicanale','omnicanalita','multichannel','multicanale'],['pod','difference','differenza'],['pop','parity'],['mantra','slogan'],['name','nome','nomi','naming'],['loyalty','fedelta','loyal'],['positioning','posizionamento','position'],['element','elementi','elemento','logo'],['portfolio','portafoglio','bcg'],['function','funzioni','funzione','functions'],['case','caso','casi','olivara','bruma']].map(g=>g.map(stem));
+const DOCS=[];
+D.CH.forEach((c,i)=>{const parts=c.h.split('<h3>');DOCS.push({ch:i,t:c.t,h:parts[0],k:'sec',i:1});parts.slice(1).forEach(p=>{const j=p.indexOf('</h3>');DOCS.push({ch:i,t:p.slice(0,j).replace(/<[^>]+>/g,''),h:p.slice(j+5),k:'sec'})});c.c.forEach(q=>DOCS.push({ch:i,t:q[0],h:'<p>'+q[1]+'</p>',k:'qa'}))});
+D.F.forEach(f=>DOCS.push({ch:f[0]-1,t:f[1],h:'<p>'+f[2]+'</p>',k:'card'}));
+D.T.forEach(t=>DOCS.push({ch:-1,t:IT?'Trappola d\'esame':'Exam trap',h:'<p>'+t+'</p>',k:'trap',x:t}));
+D.CASES.forEach(c=>c.qs.forEach(q=>DOCS.push({ch:-2,t:c.n+' · '+q[0],h:q[1],k:'case'})));
+const tmp=document.createElement('div');
+DOCS.forEach(d=>{tmp.innerHTML=d.h;d.txt=tmp.textContent;const tf={};toks(d.txt+' '+(d.x||'')).forEach(w=>tf[w]=(tf[w]||0)+1);toks(d.t).forEach(w=>tf[w]=(tf[w]||0)+4);d.tf=tf;d.len=Object.values(tf).reduce((a,b)=>a+b,0)});
+const DF={};DOCS.forEach(d=>Object.keys(d.tf).forEach(w=>DF[w]=(DF[w]||0)+1));
+const AVG=DOCS.reduce((a,d)=>a+d.len,0)/DOCS.length;
+const search=q=>{const qt=toks(q);const wts={};qt.forEach(w=>{wts[w]=Math.max(wts[w]||0,1);ALIAS.forEach(g=>{if(g.includes(w))g.forEach(a=>{if(a!==w)wts[a]=Math.max(wts[a]||0,.45)})})});
+ return DOCS.map(d=>{let s=0;for(const w in wts){const f=d.tf[w];if(!f)continue;const idf=Math.log(1+(DOCS.length-DF[w]+.5)/(DF[w]+.5));s+=wts[w]*idf*(f*2.2)/(f+1.2*(.25+.75*d.len/AVG))}if(d.k==='sec')s*=1.15;if(d.i)s*=.55;return{d,s}}).filter(r=>r.s>0).sort((a,b)=>b.s-a.s)};
+const chLabel=d=>d.ch>=0?`${U.chap} ${d.ch+1} · ${d.t}`:d.t;
+const claudeUrl=q=>'https://claude.ai/new?q='+encodeURIComponent(U.claudeCtx+q+U.claudeEnd);
+let chat=st.get('chat',[]),pending=null;
+const say=(role,html,q)=>{chat.push({r:role,h:html,q:q||''});if(chat.length>40)chat=chat.slice(-40);st.set('chat',chat)};
+const acts=(q,ch)=>`<div class="acts">${ch>=0?`<button class="btn" data-open="${ch}">${U.open}</button>`:''}<a class="btn" href="${claudeUrl(q)}" target="_blank" rel="noopener">${U.askClaude} ↗</a></div>`;
+const chFromQ=q=>{const m=norm(q).match(/(?:chapter|capitolo|cap|ch)\.?\s*(\d{1,2})/);if(m){const n=+m[1];if(n>=1&&n<=10)return n-1}return null};
+const summary=i=>{const c=D.CH[i];tmp.innerHTML=c.h;const lead=tmp.querySelector('.lead');const hs=[...tmp.querySelectorAll('h3')].map(h=>h.textContent);
+ const pts=[...tmp.querySelectorAll('.box.key,.box.trap')].map(b=>{const t=b.cloneNode(true);const f=t.querySelector('b');if(f)f.remove();return t.innerHTML});
+ return `<div class="src">${U.chap} ${i+1}</div><b>${c.t}</b><p style="margin-top:6px">${lead?lead.innerHTML:''}</p><p class="small mute">${U.covers}: ${hs.join(' · ')}</p><b>${U.remember}</b><ul>${pts.map(p=>`<li>${p}</li>`).join('')}</ul>`};
+const answer=q=>{const n=norm(q);const chN=chFromQ(q);
+ if(/(summar|riassum|sintesi|overview|recap|in short|in breve)/.test(n)){let i=chN;if(i==null){const r=search(q)[0];i=r&&r.d.ch>=0?r.d.ch:null}
+  if(i!=null)return summary(i)+acts(q,i)}
+ if(/(next|what should i|what do i do|where (do|should) i start|cosa (devo|faccio)|prossim|da dove|study now|adesso)/.test(n)&&!/(next chapter)/.test(n)){const nx=nextStep();return `<b>${U.nextIs}</b><p style="margin:6px 0 0">${nx?nx.t+'. '+nx.d+'.':U.allDone}</p><div class="acts"><button class="btn hot" data-next="1">${U.nextGo} →</button><a class="btn" href="#path">${U.nav.path}</a></div>`}
+ if(/(quiz me|test me|interrog|fammi.*(quiz|domand)|ask me)/.test(n)){let i=chN;if(i==null){const r=search(q.replace(/quiz|test|me|fammi|un/gi,''))[0];i=r&&r.d.ch>=0?r.d.ch:null}
+  const pool=D.Q.map((x,j)=>j).filter(j=>i==null||D.Q[j][0]===i+1);const id=pool[Math.floor(Math.random()*pool.length)];const x=D.Q[id];
+  return `<div class="src">${U.quizIntro} ${U.chap.toLowerCase()} ${x[0]}</div><b>${x[1]}</b><div class="acts" style="flex-direction:column">${x[2].map((o,j)=>`<button class="opt" style="margin:0" data-qz="${id}" data-o="${j}">${String.fromCharCode(97+j)}) ${o}</button>`).join('')}</div>`}
+ if(/(case|caso|casi)/.test(n)&&/(answer|rispond|how|come|write|scriv|method|metodo)/.test(n)){return `<b>${U.nav.cases}</b><ol style="margin-top:8px">${U.m5.map(r=>`<li><b>${r[0].replace(/^\d\.\s*/,'')}</b>: ${r[1]} <span class="mute">${r[2]}</span></li>`).join('')}</ol><div class="box trap" style="margin-bottom:0">${U.lost}</div><div class="acts"><a class="btn hot" href="#cases">${U.nav.cases} →</a><a class="btn" href="${claudeUrl(q)}" target="_blank" rel="noopener">${U.askClaude} ↗</a></div>`}
+ const res=search(q);if(!res.length||res[0].s<1.2)return `<p style="margin:0">${U.notfound}</p>${acts(q,-1)}`;
+ const top=res[0].d;const secs=res.filter(r=>r.d.k==='sec'||r.d.k==='case');let h='',shown=null;
+ if(top.k==='sec'||top.k==='case'){shown=top;h+=`<div class="src">${U.from} · ${chLabel(top)}</div>${top.k==='case'?`<b>${top.t}</b>`:''}${top.h}`}
+ else{h+=`<div class="src">${U.from} · ${top.ch>=0?U.chap+' '+(top.ch+1):top.t}</div><div class="box key" style="margin-top:4px"><b>${top.t}</b>${top.h.replace(/<\/?p>/g,'')}</div>`;
+  const full=secs.find(r=>r.d.ch===top.ch&&r.s>=res[0].s*.25)||secs.find(r=>r.s>=res[0].s*.5);
+  if(full){shown=full.d;h+=`<div class="src" style="margin-top:14px">${IT?'Spiegazione completa':'Full explanation'} · ${chLabel(full.d)}</div>${full.d.k==='case'?`<b>${full.d.t}</b>`:''}${full.d.h}`}}
+ const sec=secs.find(r=>r.d!==shown&&r.d!==top&&r.s>=res[0].s*.5&&r.d.ch!==(shown||top).ch);
+ if(sec)h+=`<details style="margin-top:12px"><summary>${U.also}: ${chLabel(sec.d)}</summary>${sec.d.k==='case'?`<b>${sec.d.t}</b>`:''}${sec.d.h}</details>`;
+ return h+acts(q,(shown||top).ch)};
+const helperV=()=>{if(!chat.length)say('bot',`<p style="margin:0">${U.hello}</p>`);
+ $('#view').innerHTML=`<h1>${U.nav.helper} <span class="g">· ${U.helperG}</span></h1><p class="mute" style="max-width:760px">${U.helperS}</p>
+ <div class="card chat"><div class="msgs" id="msgs" aria-live="polite"></div><div class="sugg">${U.sug.map(s=>`<button class="chip" data-s="${esc(s)}">${s}</button>`).join('')}</div>
+ <form class="ask" id="askf"><input type="text" id="askq" placeholder="${U.ph}" autocomplete="off" aria-label="${U.ph}"><button class="btn hot" type="submit">${U.send}</button></form>
+ <div style="display:flex;justify-content:flex-end;margin-top:8px"><button class="btn" id="clr" style="min-height:32px;padding:4px 12px;font-size:13px">${U.clear}</button></div></div>`;
+ const box=$('#msgs');
+ const paint=()=>{box.innerHTML=chat.map(m=>`<div class="msg ${m.r}">${m.r==='me'?esc(m.h):m.h}</div>`).join('');box.scrollTop=box.scrollHeight};
+ const ask=q=>{q=q.trim();if(!q)return;say('me',q);say('bot',answer(q),q);paint()};
+ paint();
+ $('#askf').onsubmit=e=>{e.preventDefault();const i=$('#askq');ask(i.value);i.value='';i.focus()};
+ document.querySelectorAll('.sugg .chip').forEach(b=>b.onclick=()=>ask(b.dataset.s));
+ $('#clr').onclick=()=>{chat=[];st.set('chat',[]);helperV()};
+ box.onclick=e=>{const o=e.target.closest('[data-open]');if(o){go('learn-'+(+o.dataset.open+1));return}
+  if(e.target.closest('[data-next]')){const nx=nextStep();if(nx)nx.go();return}
+  const z=e.target.closest('[data-qz]');if(z){const x=D.Q[+z.dataset.qz],j=+z.dataset.o,wrap=z.parentElement;if(wrap.dataset.done)return;wrap.dataset.done=1;
+   wrap.querySelectorAll('[data-qz]').forEach(b=>{const bj=+b.dataset.o;if(bj===x[3])b.classList.add('right');else if(bj===j)b.classList.add('wrong')});
+   const p=document.createElement('div');p.className='why';p.innerHTML=`<b>${j===x[3]?U.good[0]:U.bad}</b> ${x[4]}`;wrap.after(p);
+   const m=wrap.closest('.msg');const idx=[...box.children].indexOf(m);if(idx>=0){chat[idx].h=m.innerHTML;st.set('chat',chat)}}};
+ if(pending){const q=pending;pending=null;ask(q)}else $('#askq').focus({preventScroll:true})};
+
+/* ---------- ROUTER ---------- */
+const route=()=>{clearInterval(mT);let h=location.hash.slice(1)||'today';let n=null;const m=h.match(/^learn-(\d+)$/);if(m){n=Math.min(9,Math.max(0,+m[1]-1));h='learn'}
+ if(!VIEWS.includes(h))h='today';
+ if(h==='cases'||h==='sheet'){const s=st.get('seen',[]);if(!s.includes(h)){s.push(h);st.set('seen',s)}}
+ document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===h));
+ ({today:todayV,path:pathV,learn:()=>learnV(n),helper:helperV,cards:cardsV,quiz:quizV,cases:casesV,mock:mockV,sheet:sheetV})[h]();
+ window.scrollTo({top:0})};
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
