@@ -205,7 +205,7 @@ before:'<b>Before you start</b><ul><li>Notes away. Phone face down.</li><li>Part
 sheetG:'every model',traps:'The traps the exam sets',
 helperG:'ask anything',helperS:'Ask about any part of the course. It answers from your course notes, can summarise a chapter, quiz you, or tell you what to do next.',
 hello:'Ciao Raffaella. Ask me anything about the course: a model, a difference, a chapter summary, or what to study next. You can also say "quiz me on chapter 7".',
-ph:'Ask a question...',send:'Send',from:'From your notes',open:'Open the chapter',askClaude:'Ask Claude',clear:'Clear chat',
+ph:'Ask a question...',send:'Send',from:'From your notes',open:'Open the chapter',clear:'Clear chat',
 sug:['What should I do next?','Summarise chapter 3','Equity vs value?','Explain Kapferer\'s prism','Line vs category extension','Quiz me on chapter 7','How do I answer case 1?','Who is liable for AI?'],
 covers:'Covers',remember:'The points to remember',notfound:'I could not find that in your notes. Try other words, or a model name like "Kapferer" or "licensing".',
 nextIs:'Your next step:',quizIntro:'Here is one from',also:'Also relevant',
@@ -236,7 +236,7 @@ before:'<b>Prima di iniziare</b><ul><li>Appunti via. Telefono a faccia in giù.<
 sheetG:'tutti i modelli',traps:'Le trappole dell\'esame',
 helperG:'chiedi qualsiasi cosa',helperS:'Chiedi di qualsiasi parte del corso. Risponde dai tuoi appunti, può riassumere un capitolo, farti un quiz o dirti cosa fare dopo.',
 hello:'Ciao Raffaella. Chiedimi qualsiasi cosa sul corso: un modello, una differenza, il riassunto di un capitolo o cosa studiare dopo. Puoi anche dire "fammi un quiz sul capitolo 7".',
-ph:'Fai una domanda...',send:'Invia',from:'Dai tuoi appunti',open:'Apri il capitolo',askClaude:'Chiedi a Claude',clear:'Cancella chat',
+ph:'Fai una domanda...',send:'Invia',from:'Dai tuoi appunti',open:'Apri il capitolo',clear:'Cancella chat',
 sug:['Cosa devo fare adesso?','Riassumi il capitolo 3','Differenza tra equity e value?','Spiegami il prisma di Kapferer','Line o category extension','Fammi un quiz sul capitolo 7','Come rispondo al caso 1?','Chi è responsabile dell\'IA?'],
 covers:'Tratta',remember:'I punti da ricordare',notfound:'Non l\'ho trovato nei tuoi appunti. Prova con altre parole, o con il nome di un modello come "Kapferer" o "licensing".',
 nextIs:'Il tuo prossimo passo:',quizIntro:'Eccone una dal',also:'Vedi anche',
@@ -408,7 +408,7 @@ const AVG=DOCS.reduce((a,d)=>a+d.len,0)/DOCS.length;
 const search=q=>{const qt=toks(q);const wts={};qt.forEach(w=>{wts[w]=Math.max(wts[w]||0,1);ALIAS.forEach(g=>{if(g.includes(w))g.forEach(a=>{if(a!==w)wts[a]=Math.max(wts[a]||0,.45)})})});
  return DOCS.map(d=>{let s=0;for(const w in wts){const f=d.tf[w];if(!f)continue;const idf=Math.log(1+(DOCS.length-DF[w]+.5)/(DF[w]+.5));s+=wts[w]*idf*(f*2.2)/(f+1.2*(.25+.75*d.len/AVG))}if(d.k==='sec')s*=1.15;if(d.i)s*=.55;return{d,s}}).filter(r=>r.s>0).sort((a,b)=>b.s-a.s)};
 const chLabel=d=>d.ch>=0?`${U.chap} ${d.ch+1} · ${d.t}`:d.t;
-const claudeUrl=q=>'https://claude.ai/new?q='+encodeURIComponent(U.claudeCtx+q+U.claudeEnd);
+
 let chat=st.get('chat',[]),pending=null;
 const say=(role,html,q)=>{chat.push({r:role,h:html,q:q||''});if(chat.length>40)chat=chat.slice(-40);st.set('chat',chat)};
 const acts=(q,ch)=>`<div class="acts">${ch>=0?`<button class="btn" data-open="${ch}">${U.open}</button>`:''}</div>`;
