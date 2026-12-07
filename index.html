@@ -203,11 +203,11 @@ casehint:'Write your answer first. Then open the model answer and compare: did y
 mockG:'60 minutes',mockS:'A new paper in the same format as the real one: 20 questions, then two cases, one hour, no notes. These are not the class mock questions, so they test understanding, not memory.',
 before:'<b>Before you start</b><ul><li>Notes away. Phone face down.</li><li>Part I: about 15 minutes. Part II: about 20 minutes per case.</li><li>The clock keeps running if you close the page.</li></ul>',startT:'Start the clock: 60 minutes',tleft:'Time left',tup:'Time is up',reset:'Reset mock',p1:'Part I: 20 questions (5 points)',correct:'of 20 correct. Green is right, red is wrong; the reason is under each.',mark:'Mark Part I',p2:'Part II: two cases (5 points)',p2i:'Answer each in 4 to 6 lines with the five-step method. Then open the model answers and mark yourself: about 0.6 points per question if you named the model, used the case facts, decided and justified.',
 sheetG:'every model',traps:'The traps the exam sets',
-helperG:'ask anything',helperS:'Ask about any part of the course. It answers from your course notes, can summarise a chapter, quiz you, or tell you what to do next. For anything beyond the notes, tap "Ask Claude".',
+helperG:'ask anything',helperS:'Ask about any part of the course. It answers from your course notes, can summarise a chapter, quiz you, or tell you what to do next.',
 hello:'Ciao Raffaella. Ask me anything about the course: a model, a difference, a chapter summary, or what to study next. You can also say "quiz me on chapter 7".',
 ph:'Ask a question...',send:'Send',from:'From your notes',open:'Open the chapter',askClaude:'Ask Claude',clear:'Clear chat',
 sug:['What should I do next?','Summarise chapter 3','Equity vs value?','Explain Kapferer\'s prism','Line vs category extension','Quiz me on chapter 7','How do I answer case 1?','Who is liable for AI?'],
-covers:'Covers',remember:'The points to remember',notfound:'I could not find that in your notes. Try other words, or ask Claude, who gets your question with the course context.',
+covers:'Covers',remember:'The points to remember',notfound:'I could not find that in your notes. Try other words, or a model name like "Kapferer" or "licensing".',
 nextIs:'Your next step:',quizIntro:'Here is one from',also:'Also relevant',
 claudeCtx:'I am studying for my Branding exam at university (Keller\'s brand equity and resonance pyramid, Aaker, Kapferer\'s prism, positioning, brand elements, architecture, extensions, licensing, co-branding, revitalisation, global brands, AI in branding). The exam is 20 multiple-choice questions and 2 business cases. My question: ',claudeEnd:' Explain it simply, give an example, and tell me how it could come up in the exam.'};
 const UIT={nav:{today:'Oggi',path:'Il tuo percorso',learn:'Studia',helper:'Assistente',cards:'Flashcard',quiz:'Quiz',cases:'Casi',mock:'Simulazione',sheet:'Riassunto'},
@@ -234,11 +234,11 @@ casehint:'Scrivi prima la tua risposta. Poi apri la risposta modello e confronta
 mockG:'60 minuti',mockS:'Un compito nuovo con lo stesso formato di quello vero: 20 domande, poi due casi, un\'ora, senza appunti. Non sono le domande della simulazione di classe, quindi verifica se hai capito, non se ricordi.',
 before:'<b>Prima di iniziare</b><ul><li>Appunti via. Telefono a faccia in giù.</li><li>Parte I: circa 15 minuti. Parte II: circa 20 minuti per caso.</li><li>Il tempo scorre anche se chiudi la pagina.</li></ul>',startT:'Avvia il timer: 60 minuti',tleft:'Tempo rimasto',tup:'Tempo scaduto',reset:'Ricomincia',p1:'Parte I: 20 domande (5 punti)',correct:'su 20 corrette. Verde è giusto, rosso è sbagliato; la spiegazione è sotto ogni domanda.',mark:'Correggi la Parte I',p2:'Parte II: due casi (5 punti)',p2i:'Rispondi a ciascuna in 4-6 righe con il metodo dei cinque passi. Poi apri le risposte modello e valutati: circa 0,6 punti a domanda se hai nominato il modello, usato i dati, deciso e giustificato.',
 sheetG:'tutti i modelli',traps:'Le trappole dell\'esame',
-helperG:'chiedi qualsiasi cosa',helperS:'Chiedi di qualsiasi parte del corso. Risponde dai tuoi appunti, può riassumere un capitolo, farti un quiz o dirti cosa fare dopo. Per tutto il resto, tocca "Chiedi a Claude".',
+helperG:'chiedi qualsiasi cosa',helperS:'Chiedi di qualsiasi parte del corso. Risponde dai tuoi appunti, può riassumere un capitolo, farti un quiz o dirti cosa fare dopo.',
 hello:'Ciao Raffaella. Chiedimi qualsiasi cosa sul corso: un modello, una differenza, il riassunto di un capitolo o cosa studiare dopo. Puoi anche dire "fammi un quiz sul capitolo 7".',
 ph:'Fai una domanda...',send:'Invia',from:'Dai tuoi appunti',open:'Apri il capitolo',askClaude:'Chiedi a Claude',clear:'Cancella chat',
 sug:['Cosa devo fare adesso?','Riassumi il capitolo 3','Differenza tra equity e value?','Spiegami il prisma di Kapferer','Line o category extension','Fammi un quiz sul capitolo 7','Come rispondo al caso 1?','Chi è responsabile dell\'IA?'],
-covers:'Tratta',remember:'I punti da ricordare',notfound:'Non l\'ho trovato nei tuoi appunti. Prova con altre parole, oppure chiedi a Claude, che riceve la tua domanda con il contesto del corso.',
+covers:'Tratta',remember:'I punti da ricordare',notfound:'Non l\'ho trovato nei tuoi appunti. Prova con altre parole, o con il nome di un modello come "Kapferer" o "licensing".',
 nextIs:'Il tuo prossimo passo:',quizIntro:'Eccone una dal',also:'Vedi anche',
 claudeCtx:'Sto studiando per l\'esame di Branding all\'università (brand equity di Keller e la resonance pyramid, Aaker, il prisma di Kapferer, posizionamento, brand elements, architettura, estensioni, licensing, co-branding, revitalization, brand globali, IA nel branding). L\'esame ha 20 domande a scelta multipla e 2 casi aziendali. La mia domanda: ',claudeEnd:' Spiegamelo in modo semplice, in italiano, con un esempio, e dimmi come potrebbe uscire all\'esame.'};
 const U=IT?UIT:UEN;
@@ -411,7 +411,7 @@ const chLabel=d=>d.ch>=0?`${U.chap} ${d.ch+1} · ${d.t}`:d.t;
 const claudeUrl=q=>'https://claude.ai/new?q='+encodeURIComponent(U.claudeCtx+q+U.claudeEnd);
 let chat=st.get('chat',[]),pending=null;
 const say=(role,html,q)=>{chat.push({r:role,h:html,q:q||''});if(chat.length>40)chat=chat.slice(-40);st.set('chat',chat)};
-const acts=(q,ch)=>`<div class="acts">${ch>=0?`<button class="btn" data-open="${ch}">${U.open}</button>`:''}<a class="btn" href="${claudeUrl(q)}" target="_blank" rel="noopener">${U.askClaude} ↗</a></div>`;
+const acts=(q,ch)=>`<div class="acts">${ch>=0?`<button class="btn" data-open="${ch}">${U.open}</button>`:''}</div>`;
 const chFromQ=q=>{const m=norm(q).match(/(?:chapter|capitolo|cap|ch)\.?\s*(\d{1,2})/);if(m){const n=+m[1];if(n>=1&&n<=10)return n-1}return null};
 const summary=i=>{const c=D.CH[i];tmp.innerHTML=c.h;const lead=tmp.querySelector('.lead');const hs=[...tmp.querySelectorAll('h3')].map(h=>h.textContent);
  const pts=[...tmp.querySelectorAll('.box.key,.box.trap')].map(b=>{const t=b.cloneNode(true);const f=t.querySelector('b');if(f)f.remove();return t.innerHTML});
@@ -423,7 +423,7 @@ const answer=q=>{const n=norm(q);const chN=chFromQ(q);
  if(/(quiz me|test me|interrog|fammi.*(quiz|domand)|ask me)/.test(n)){let i=chN;if(i==null){const r=search(q.replace(/quiz|test|me|fammi|un/gi,''))[0];i=r&&r.d.ch>=0?r.d.ch:null}
   const pool=D.Q.map((x,j)=>j).filter(j=>i==null||D.Q[j][0]===i+1);const id=pool[Math.floor(Math.random()*pool.length)];const x=D.Q[id];
   return `<div class="src">${U.quizIntro} ${U.chap.toLowerCase()} ${x[0]}</div><b>${x[1]}</b><div class="acts" style="flex-direction:column">${x[2].map((o,j)=>`<button class="opt" style="margin:0" data-qz="${id}" data-o="${j}">${String.fromCharCode(97+j)}) ${o}</button>`).join('')}</div>`}
- if(/(case|caso|casi)/.test(n)&&/(answer|rispond|how|come|write|scriv|method|metodo)/.test(n)){return `<b>${U.nav.cases}</b><ol style="margin-top:8px">${U.m5.map(r=>`<li><b>${r[0].replace(/^\d\.\s*/,'')}</b>: ${r[1]} <span class="mute">${r[2]}</span></li>`).join('')}</ol><div class="box trap" style="margin-bottom:0">${U.lost}</div><div class="acts"><a class="btn hot" href="#cases">${U.nav.cases} →</a><a class="btn" href="${claudeUrl(q)}" target="_blank" rel="noopener">${U.askClaude} ↗</a></div>`}
+ if(/(case|caso|casi)/.test(n)&&/(answer|rispond|how|come|write|scriv|method|metodo)/.test(n)){return `<b>${U.nav.cases}</b><ol style="margin-top:8px">${U.m5.map(r=>`<li><b>${r[0].replace(/^\d\.\s*/,'')}</b>: ${r[1]} <span class="mute">${r[2]}</span></li>`).join('')}</ol><div class="box trap" style="margin-bottom:0">${U.lost}</div><div class="acts"><a class="btn hot" href="#cases">${U.nav.cases} →</a></div>`}
  const res=search(q);if(!res.length||res[0].s<1.2)return `<p style="margin:0">${U.notfound}</p>${acts(q,-1)}`;
  const top=res[0].d;const secs=res.filter(r=>r.d.k==='sec'||r.d.k==='case');let h='',shown=null;
  if(top.k==='sec'||top.k==='case'){shown=top;h+=`<div class="src">${U.from} · ${chLabel(top)}</div>${top.k==='case'?`<b>${top.t}</b>`:''}${top.h}`}
